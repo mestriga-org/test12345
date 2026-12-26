@@ -15,4 +15,3 @@ jobs:
       - uses: $/.github/actions/dump-input
         with:
           ${{ inputs  }}
-          other: a
