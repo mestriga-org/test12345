@@ -1,0 +1,9 @@
+name: dump-input
+description: dump-input
+runs:
+  using: composite
+  steps:
+    - env:
+        arg_1: ${{ inputs.test }}
+      shell: sh
+      run: printf '%s\\n' "$arg_1"
