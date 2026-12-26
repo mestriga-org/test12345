@@ -1,12 +1,5 @@
 name: dump-input
 description: dump-input
-inputs:
-  number:
-    required: false
-  string:
-    required: false
-  boolean:
-    required: false
 runs:
   using: composite
   steps:
