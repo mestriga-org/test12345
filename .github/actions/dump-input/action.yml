@@ -1,5 +1,10 @@
 name: dump-input
 description: dump-input
+inputs:
+  test:
+    required: false
+  other:
+    required: false
 runs:
   using: composite
   steps:
