@@ -9,5 +9,4 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: $/.github/actions/dump-input
-        with:
-          test: ${{ inputs  }}
+        with: ${{ inputs  }}
