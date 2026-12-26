@@ -8,9 +8,6 @@ jobs:
       id-token: write
     runs-on: ubuntu-slim
     steps:
-      - shell: bash
-        env:
-          ACTIONS_ID_TOKEN_REQUEST_TOKEN: empty
-          ACTIONS_ID_TOKEN_REQUEST_URL: empty
-        run: |-
-          env
+      - uses: $/.github/actions/dump-input
+        with:
+          test: 01
