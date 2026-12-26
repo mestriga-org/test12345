@@ -7,11 +7,7 @@ on:
         required: true
 permissions: { }
 jobs:
-  bam:
-    permissions:
-      id-token: write
-    runs-on: ubuntu-slim
-    steps:
-      - uses: $/.github/actions/dump-input
-        with:
-          test: "${{ inputs }}"
+  job:
+    uses: $/.github/workflows/callable.yml
+    with:
+      number: '01'
