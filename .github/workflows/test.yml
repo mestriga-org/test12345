@@ -14,4 +14,4 @@ jobs:
     steps:
       - uses: $/.github/actions/dump-input
         with:
-          ${{ inputs  }}
+          test: ${{ inputs  }}
