@@ -2,7 +2,7 @@ on:
   workflow_call:
     inputs:
       number:
-        type: number
+        type: string
 jobs:
   single:
     runs-on: ubuntu-slim
