@@ -3,8 +3,14 @@ on:
     inputs:
       number:
         type: number
+      string:
+        type: string
+      boolean:
+        type: boolean
 jobs:
   single:
     runs-on: ubuntu-slim
+    env:
+      INPUT_INPUTS: ${{ toJson(inputs) }}
     steps:
-      - run: exit 1
+      - run: command -p printf '%s\\n' "${INPUT_INPUTS:?}"

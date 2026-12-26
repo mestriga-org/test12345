@@ -10,4 +10,6 @@ jobs:
   job:
     uses: $/.github/workflows/callable.yml
     with:
-      number: ${{ '1' }}
+      number: 1
+      string: abc
+      boolean: true
