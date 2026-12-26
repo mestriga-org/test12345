@@ -23,4 +23,7 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: $/.github/actions/dump-input
-        with: ${{ inputs }}
+        with:
+          number: 01
+          string: abc
+          boolean: True
