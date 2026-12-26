@@ -10,4 +10,4 @@ jobs:
   job:
     uses: $/.github/workflows/callable.yml
     with:
-      number: '01'
+      number: ${{ '01' }}
