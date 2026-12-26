@@ -1,6 +1,10 @@
 
 on:
   workflow_dispatch:
+    inputs:
+      test:
+        type: string
+        required: true
 permissions: { }
 jobs:
   bam:
