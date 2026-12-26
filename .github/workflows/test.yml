@@ -13,3 +13,11 @@ jobs:
       number: 1
       string: abc
       boolean: true
+  job2:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: $/.github/actions/dump-input
+        with:
+          number: 1
+          string: abc
+          boolean: true

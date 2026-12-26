@@ -1,14 +1,16 @@
 name: dump-input
 description: dump-input
 inputs:
-  test:
+  number:
     required: false
-  other:
+  string:
+    required: false
+  boolean:
     required: false
 runs:
   using: composite
   steps:
-    - env:
-        arg_1: ${{ inputs.test }}
-      shell: sh
-      run: printf '%s\\n' "$arg_1"
+    - shell: sh
+      env:
+        INPUT_INPUTS: ${{ toJson(inputs) }}
+      run: command -p printf '%s\\n' "${INPUT_INPUTS:?}"
