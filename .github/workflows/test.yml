@@ -24,6 +24,6 @@ jobs:
     steps:
       - uses: $/.github/actions/dump-input
         with:
-          number: 01
-          string: abc
-          boolean: True
+          Number: 01
+          String: abc
+          Boolean: True
