@@ -8,4 +8,4 @@ jobs:
     steps:
       - name: JobStepName
         id: job-step-id
-        uses: $/.github/actions/test
+        uses: mestriga-org/test12345/.github/actions/test@main
