@@ -5,5 +5,5 @@ runs:
   steps:
     - name: Action step name
       id: action-step-id
-      run: exit 1
+      run: exit 0
       shell: sh
