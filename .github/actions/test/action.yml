@@ -4,5 +4,6 @@ runs:
   using: composite
   steps:
     - name: Action step name
+      id: action-step-id
       run: exit 1
       shell: sh
