@@ -6,6 +6,6 @@ jobs:
   job:
     runs-on: ubuntu-slim
     steps:
-      - name: Job step name
+      - name: JobStepName
         id: job-step-id
         uses: $/.github/actions/test

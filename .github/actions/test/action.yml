@@ -3,7 +3,7 @@ description: test
 runs:
   using: composite
   steps:
-    - name: Action step name
+    - name: ActionStepName
       id: action-step-id
       run: exit 0
       shell: sh
