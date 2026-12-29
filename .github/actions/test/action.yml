@@ -1,5 +1,7 @@
 name: test
 description: test
+inputs: { }
+outputs: { }
 runs:
   using: composite
   steps:
