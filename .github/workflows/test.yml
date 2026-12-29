@@ -16,4 +16,5 @@ jobs:
   job:
     runs-on: ubuntu-slim
     steps:
-      - uses: $/.github/actions/test
+      - name: Job step name
+        uses: $/.github/actions/test

@@ -3,6 +3,6 @@ description: test
 runs:
   using: composite
   steps:
-    - name: boo
+    - name: Action step name
       run: exit 1
       shell: sh
