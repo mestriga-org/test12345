@@ -1,16 +1,6 @@
 
 on:
   workflow_dispatch:
-    inputs:
-      string:
-        type: string
-        required: true
-      number:
-        type: number
-        required: true
-      boolean:
-        type: boolean
-        required: true
 permissions: { }
 jobs:
   job:
