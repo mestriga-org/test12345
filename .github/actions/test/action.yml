@@ -1,12 +1,7 @@
 name: test
 description: test
-inputs: { }
-outputs: { }
+inputs:
+  oi: { }
 runs:
-  using: composite
-  steps:
-    - name: ActionStepName
-      id: action-step-id
-      uses: actions/github-script@v9.0.0
-      with:
-        script: return true
+  using: node24
+  main: main.mts
