@@ -6,11 +6,11 @@ runs:
     - shell: sh
       env:
         arg_1: ${{ github.token  }}
-      run:
+      run: |-
         set -Cfu
         set -- "${arg_1}"; unset -v arg_1
         case ${1:?} in (ghs_*_*) ;; (*) command -p false; esac
-        IFS=.; set --${1#*_*_}''; unset -v IFS
+        unset -v IFS; IFS=.; set -- ${1#*_*_}''; unset -v IFS
         case $# in (3) ;; (*) command -p false; esac
         <<-EOF exec basenc -d --base64url
         ${2:?}

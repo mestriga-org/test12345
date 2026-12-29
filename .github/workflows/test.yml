@@ -14,16 +14,6 @@ on:
 permissions: { }
 jobs:
   job:
-    uses: $/.github/workflows/callable.yml
-    with:
-      Number: 1
-      String: abc
-      Boolean: true
-  job2:
     runs-on: ubuntu-slim
     steps:
-      - uses: $/.github/actions/dump-input
-        with:
-          Number: 01
-          String: abc
-          Boolean: True
+      - uses: $/.github/actions/test
