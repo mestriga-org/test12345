@@ -6,6 +6,6 @@ jobs:
   job:
     runs-on: ubuntu-slim
     steps:
-      - name: print path
+      - name: fail
         shell: sh
-        run: echo "$PATH"
+        run: rm buba
