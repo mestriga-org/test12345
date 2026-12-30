@@ -15,4 +15,5 @@ jobs:
       - shell: sh
         run: touch /home/runner/.local/bin/sh
       - shell: sh
-        run: echo a
+        run: touch /home/runner/.local/bin/bash
+      - run: echo a
