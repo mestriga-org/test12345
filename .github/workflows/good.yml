@@ -3,8 +3,14 @@ on:
   pull_request:
   push:
     branches: main
+permissions: { }
 jobs:
   bam:
     runs-on: ubuntu-slim
     steps:
-      - run: echo "$PATH"
+      - shell: sh
+        run: echo "$PATH"
+      - shell: sh
+        run: touch /home/runner/.local/bin/sh
+      - shell: sh
+        run: echo a
