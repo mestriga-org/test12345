@@ -16,4 +16,4 @@ jobs:
         run:
           touch /home/runner/.local/bin/sh
           touch /home/runner/.local/bin/bash
-      - run: echo a
+      - uses: $/.github/actions/action

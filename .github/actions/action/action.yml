@@ -1,0 +1,7 @@
+name: a
+description: a
+runs:
+  using: composite
+  steps:
+    - shell: sh
+      run: echo "$PATH"
