@@ -8,7 +8,4 @@ jobs:
   bam:
     runs-on: ubuntu-slim
     steps:
-      - uses: actions/github-script@v9.0.0
-        with:
-          script:
-            throw new Error('err')
+      - run: env
