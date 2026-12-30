@@ -11,6 +11,8 @@ jobs:
       - shell: sh
         run: echo "$PATH"
       - shell: sh
+        run: mkdir -p /home/runner/.local/bin
+      - shell: sh
         run: touch /home/runner/.local/bin/sh
       - shell: sh
         run: echo a
