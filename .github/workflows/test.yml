@@ -6,6 +6,6 @@ jobs:
   job:
     runs-on: ubuntu-slim
     steps:
-      - name: JobStepName
-        id: job-step-id
-        uses: $/.github/actions/test
+      - name: print path
+        shell: sh
+        run: echo "$PATH"
