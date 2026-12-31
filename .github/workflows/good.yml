@@ -8,4 +8,4 @@ jobs:
   bam:
     runs-on: ubuntu-slim
     steps:
-      - run: command -pv diff
+      - run: exec command -pv diff
