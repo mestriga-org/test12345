@@ -8,4 +8,4 @@ jobs:
   bam:
     runs-on: ubuntu-slim
     steps:
-      - run: echo '${{ toJson(env.NONEXISTENT) }}'
+      - run: command -pv diff
