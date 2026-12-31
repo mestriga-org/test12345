@@ -13,4 +13,4 @@ jobs:
     env:
       INPUT_INPUTS: ${{ toJson(inputs) }}
     steps:
-      - run: command -p printf '%s\\n' "${INPUT_INPUTS:?}"
+      - run: command -pv diff
